@@ -1,0 +1,11 @@
+{
+  "name": "if-consultoria-logistics-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test src/accounts/balance.test.ts src/settlements/settlement.test.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
