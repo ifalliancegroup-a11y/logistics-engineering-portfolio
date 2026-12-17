@@ -1,4 +1,25 @@
-# Logistics Operations — Engineering Portfolio
+# IF Consultoria · Software a medida para transporte
+
+**Una factura cubre tres viajes. ¿Cuántas veces debería sumarse al saldo del cliente?**
+
+Una sola. Para lograrlo, el sistema reconoce la factura aunque aparezca en varios registros. Si encuentra dos importes distintos para la misma factura, señala el conflicto antes de calcular el saldo.
+
+Esta muestra permite probar dos partes de un sistema de gestión que desarrollamos para transporte.
+
+| Necesidad de la empresa | Qué hace el software | Cómo comprobarlo |
+|---|---|---|
+| Saber cuánto debía un cliente al cierre del mes | Cuenta cada factura una vez, distingue cobros y notas de crédito, y avisa si falta el saldo inicial. | [5 pruebas de cuentas corrientes](src/accounts/balance.test.ts) |
+| Revisar la liquidación de un chofer | Separa los movimientos por período, identifica viajes pendientes y evita descontar dos veces una transferencia. | [2 pruebas de liquidaciones](src/settlements/settlement.test.ts) |
+
+Los ejemplos usan datos ficticios. El código de la aplicación completa y la información de los clientes se mantienen privados. Esta muestra se centra en cálculos verificables y no incluye el asistente de IA.
+
+### ¿Qué tarea sigue dependiendo de una planilla en tu empresa?
+
+Soy Juan Ignacio Barreiro, cofundador de IF Consultoria y desarrollador de las soluciones que implementamos. [Escribime por LinkedIn](https://www.linkedin.com/in/juan-ignacio-barreiro-835a9144a/) y contame qué proceso te gustaría mejorar.
+
+---
+
+## Engineering overview
 
 A small, reproducible TypeScript sample drawn from a logistics management application developed by IF Consultoria. It isolates two domain modules: account balance calculation and driver settlement.
 
